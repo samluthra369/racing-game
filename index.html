@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Racing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-canvas" id="gameCanvas">
+            <div class="road"></div>
+            <div class="road-lines"></div>
+            <div class="car" id="car"></div>
+            
+            <div class="ui">
+                <div>Score: <span id="score">0</span></div>
+                <div>Speed: <span id="speed">1</span></div>
+            </div>
+            
+            <div class="game-over" id="gameOver">
+                <h2>Game Over!</h2>
+                <p>Final Score: <span id="finalScore">0</span></p>
+                <button class="restart-btn" onclick="restartGame()">Play Again</button>
+            </div>
+            
+            <div class="instructions">
+                Use A/D or ←/→ to steer<br>
+                Avoid the blue cars!
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
